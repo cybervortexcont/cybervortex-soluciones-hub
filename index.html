@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cyber Vortex | Soluciones Digitales y Automatización</title>
+  <title>Cyber Vortex | Ecosistema de Soluciones Digitales</title>
   <style>
     :root {
       --bg: #0b0f19;
@@ -15,10 +15,11 @@
       --accent-hover: #2563eb;
       --badge: #1e293b;
       --green: #10b981;
+      --cyan: #06b6d4;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
     body { background: var(--bg); color: var(--text); line-height: 1.5; padding: 24px 16px; }
-    .container { max-width: 960px; margin: 0 auto; }
+    .container { max-width: 1024px; margin: 0 auto; }
     header { text-align: center; margin-bottom: 36px; }
     .tag {
       display: inline-block; background: var(--badge); color: #60a5fa;
@@ -27,7 +28,17 @@
     }
     h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 800; margin-bottom: 12px; letter-spacing: -0.02em; }
     .subtitle { color: var(--muted); max-width: 660px; margin: 0 auto; font-size: 1.05rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 36px; }
+    
+    .section-title {
+      font-size: 1.25rem; font-weight: 700; margin-bottom: 20px;
+      padding-bottom: 8px; border-bottom: 2px solid var(--border);
+      display: flex; align-items: center; gap: 10px; text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .section-title.pymes { color: #60a5fa; border-color: rgba(59, 130, 246, 0.3); }
+    .section-title.tech { color: #22d3ee; border-color: rgba(6, 182, 212, 0.3); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 36px; }
+    
     .card {
       background: var(--card); border: 1px solid var(--border); border-radius: 16px;
       padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
@@ -40,17 +51,23 @@
       color: var(--green); background: rgba(16, 185, 129, 0.12);
       padding: 4px 10px; border-radius: 6px; margin-bottom: 12px;
     }
+    .pill.tech-pill {
+      color: var(--cyan); background: rgba(6, 182, 212, 0.12);
+    }
     h2 { font-size: 1.25rem; margin-bottom: 8px; }
     p { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
     ul { list-style: none; color: #d1d5db; font-size: 0.9rem; }
     ul li { margin-bottom: 6px; padding-left: 16px; position: relative; }
     ul li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: bold; }
+    .ul-tech li::before { color: var(--cyan); }
+    
     .plans-mini {
       background: rgba(15, 23, 42, 0.75); border: 1px solid var(--border);
       border-radius: 10px; padding: 10px 12px; margin-top: 10px; font-size: 0.84rem; color: #e5e7eb;
     }
     .plans-mini div { margin-bottom: 4px; }
     .plans-mini div:last-child { margin-bottom: 0; }
+    
     .btn {
       display: block; text-align: center; text-decoration: none;
       background: var(--accent); color: #fff; font-weight: 600;
@@ -61,23 +78,26 @@
       background: transparent; border: 1px solid var(--border); color: var(--text); margin-top: 8px; font-size: 0.88rem;
     }
     .btn-secondary:hover { background: #1e293b; }
+    
     .cta-box {
       background: linear-gradient(135deg, #131a2a 0%, #172554 100%);
-      border: 1px solid #1e3a8a; border-radius: 16px; padding: 28px 24px; text-align: center;
+      border: 1px solid #1e3a8a; border-radius: 16px; padding: 28px 24px; text-align: center; margin-top: 24px;
     }
     .cta-box h3 { font-size: 1.35rem; margin-bottom: 8px; }
     .cta-box p { max-width: 600px; margin: 0 auto 18px; }
-    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 32px; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 36px; }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <span class="tag">CYBER VORTEX • SOLUCIONES DIGITALES</span>
-      <h1>Ordená y automatizá tu negocio sin conocimientos técnicos</h1>
-      <p class="subtitle">Elegí la herramienta exacta según lo que tu emprendimiento necesita resolver hoy. Acceso directo oficial y asesoramiento inicial sin cargo.</p>
+      <span class="tag">CYBER VORTEX • ECOSISTEMA DIGITAL</span>
+      <h1>Herramientas, Automatización y Oportunidades Globales</h1>
+      <p class="subtitle">Elegí la herramienta para potenciar tu comercio o postulá a oportunidades de trabajo remoto internacional.</p>
     </header>
 
+    <!-- SECCIÓN 1: COMERCIOS Y PYMES -->
+    <h3 class="section-title pymes">🛒 Soluciones para Comercios y Pymes</h3>
     <section class="grid">
       <!-- TARJETA 1: DON GESTIÓN -->
       <article class="card">
@@ -101,12 +121,12 @@
         </div>
       </article>
 
-      <!-- TARJETA 2: MERCADO PAGO (CUENTA APP + POINT SMART) -->
+      <!-- TARJETA 2: MERCADO PAGO -->
       <article class="card">
         <div class="card-top">
           <span class="pill">COBROS Y CUENTA DIGITAL</span>
           <h2>Mercado Pago: Cuenta y Point Smart</h2>
-          <p>Creá tu cuenta en la app para operar y cobrar online o sumá un lector Point Smart para aceptar pagos presenciales en tu local o reparto.</p>
+          <p>Creá tu cuenta en la app para cobrar online o sumá un lector Point Smart para aceptar pagos presenciales en tu local o reparto.</p>
           <ul>
             <li>Beneficio en registro de cuenta nueva desde el enlace</li>
             <li>Acceso directo para pedir lector Point Smart con descuento</li>
@@ -133,14 +153,18 @@
           <a class="btn" href="https://www.cabgo.app/empezar?ref=luisdiaz-9JQD" target="_blank" rel="noopener">Configurar mi App Oficial →</a>
         </div>
       </article>
+    </section>
 
+    <!-- SECCIÓN 2: AUTOMATIZACIÓN Y TALENTO GLOBAL -->
+    <h3 class="section-title tech">⚙️ Automatización y Oportunidades Globales</h3>
+    <section class="grid">
       <!-- TARJETA 4: PROMETHEO AI -->
       <article class="card">
         <div class="card-top">
-          <span class="pill">AUTOMATIZACIÓN CON IA</span>
+          <span class="pill tech-pill">AUTOMATIZACIÓN CON IA</span>
           <h2>Atención Inteligente 24/7 en Redes</h2>
           <p>Automatizá respuestas, calificá consultas y evitá perder ventas por responder tarde en tus canales digitales.</p>
-          <ul>
+          <ul class="ul-tech">
             <li>Asistente entrenado para tu negocio</li>
             <li>Escalable para equipos y marcas</li>
           </ul>
@@ -150,13 +174,13 @@
         </div>
       </article>
 
-      <!-- TARJETA 5: HOSTING / DOMINIOS / WIZHOSTING -->
+      <!-- TARJETA 5: WIZHOSTING -->
       <article class="card">
         <div class="card-top">
-          <span class="pill">WEB, HOSTING Y DOMINIOS</span>
+          <span class="pill tech-pill">WEB, HOSTING Y DOMINIOS</span>
           <h2>Hosting y Presencia Online</h2>
           <p>Alojamiento web rápido y escalable para lanzar tu sitio, tienda online o proyecto profesional con soporte en español.</p>
-          <ul>
+          <ul class="ul-tech">
             <li>Enlace directo oficial de WizHosting</li>
             <li>Asesoramiento inicial sin cargo por correo</li>
           </ul>
@@ -166,16 +190,32 @@
           <a class="btn btn-secondary" href="mailto:cybervortex.contacto@gmail.com?subject=Consulta%20Web%20Hosting%20y%20Tienda%20Online&body=Hola!%20Quiero%20asesoramiento%20para%20armar%20mi%20web%2C%20hosting%20o%20tienda%20online.%20Mi%20rubro%20es%3A%20">Pedir Asesoría por Correo</a>
         </div>
       </article>
+
+      <!-- TARJETA 6: STRIDER -->
+      <article class="card">
+        <div class="card-top">
+          <span class="pill tech-pill">EMPLEOS REMOTOS TECH</span>
+          <h2>Trabajá Remoto para EE. UU. (Strider)</h2>
+          <p>Postulate a vacantes 100% remotas para desarrolladores y perfiles tecnológicos de Latinoamérica en empresas estadounidenses.</p>
+          <ul class="ul-tech">
+            <li>Acceso para perfiles con inglés B1-B2 y 3+ años de exp.</li>
+            <li>Beneficios en salud, clases de inglés y acompañamiento</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn" href="https://app.onstrider.com/refer/luisantonio_y9o8v5" target="_blank" rel="noopener">Postularme en Strider →</a>
+        </div>
+      </article>
     </section>
 
     <section class="cta-box">
-      <h3>¿No sabés cuál herramienta elegir primero?</h3>
-      <p>Escribinos contándonos qué vendés o qué proceso querés ordenar y te enviamos una recomendación concreta sin cargo.</p>
+      <h3>¿No sabés qué herramienta o recurso elegir?</h3>
+      <p>Escribinos contándonos tu situación o proyecto y te enviamos una recomendación concreta sin cargo.</p>
       <a class="btn" style="display:inline-block; padding: 12px 28px;" href="mailto:cybervortex.contacto@gmail.com?subject=Diagnostico%20Digital%20Gratuito">Escribir a cybervortex.contacto@gmail.com</a>
     </section>
 
     <footer>
-      <p>Cyber Vortex • Gestión y Soluciones Digitales — Contacto: cybervortex.contacto@gmail.com</p>
+      <p>Cyber Vortex • Ecosistema Digital — Contacto: cybervortex.contacto@gmail.com</p>
     </footer>
   </div>
 </body>
