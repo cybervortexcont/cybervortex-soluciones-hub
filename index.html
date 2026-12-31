@@ -3,10 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cyber Vortex Hub × Ecosistema Estelar AR — Conversión y Trabajo Conjunto</title>
-  <meta name="description" content="Conector HTML unificado sobre cybervortex-soluciones-hub.vercel.app: soluciones comerciales, Mercado Pago Point Smart, AR musical, MultiTrack WAV/320, recordboxs y afiliados UTM." />
+  <title>Cyber Vortex Hub — Sistema Operativo Unificado de Conversión y Casos</title>
+  <meta name="description" content="Sistema unificado en HTML: conectores de acción a enlaces propios, bonificaciones por uso, MultiTrack WAV/320, recordboxs, AR, repostería con JSON-LD y resolución de casos." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://cybervortex-soluciones-hub.vercel.app/" />
+
+  <script id="system-jsonld" type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Cyber Vortex Hub Unificado",
+      "url": "https://cybervortex-soluciones-hub.vercel.app/",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "es-AR",
+      "email": "cybervortex.contacto@gmail.com",
+      "paymentAccepted": "Mercado Pago"
+    }
+  </script>
 
   <style>
     :root {
@@ -49,20 +62,15 @@
     nav a { color: var(--muted); text-decoration: none; font-size: 0.86rem; }
     nav a:hover { color: var(--text); }
     .container { max-width: 1200px; margin: 0 auto; padding: 20px 20px 56px; display: grid; gap: 18px; }
-    .card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 20px;
-    }
-    .hero {
-      background: linear-gradient(135deg, rgba(56,189,248,0.14), rgba(168,85,247,0.15)), var(--surface);
-      display: grid; gap: 12px;
-    }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
+    .hero { background: linear-gradient(135deg, rgba(56,189,248,0.14), rgba(168,85,247,0.15)), var(--surface); display: grid; gap: 12px; }
     h1 { margin: 0; font-size: clamp(1.5rem, 3.2vw, 2.2rem); line-height: 1.15; }
     h2 { margin: 0 0 8px; font-size: 1.14rem; }
     p { margin: 0; color: var(--muted); font-size: 0.9rem; }
     .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
-    button, input, select {
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
+    button, input, select, textarea {
       background: var(--surface-2); color: var(--text);
       border: 1px solid var(--border); border-radius: 10px;
       padding: 8px 12px; font-size: 0.88rem;
@@ -91,11 +99,15 @@
     .metric { font-size: 1.4rem; font-weight: 700; color: var(--accent); margin-top: 4px; }
     .status { font-size: 0.82rem; color: var(--ok); }
     .ar-stage {
-      position: relative; width: 100%; min-height: 240px; border-radius: 14px;
+      position: relative; width: 100%; min-height: 220px; border-radius: 14px;
       overflow: hidden; border: 1px solid var(--border); background: #04070e;
     }
     .ar-stage video, .ar-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .ar-hud { position: relative; z-index: 2; padding: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+    pre {
+      margin: 0; background: #060911; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; font-size: 0.78rem; overflow-x: auto; color: #dbeafe;
+    }
     footer {
       border-top: 1px solid var(--border); padding-top: 16px;
       display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
@@ -106,14 +118,15 @@
 <body>
   <header class="nav">
     <div class="nav-inner">
-      <div class="brand">Cyber Vortex Hub × Ecosistema Estelar AR</div>
+      <div class="brand">Cyber Vortex Hub · Sistema Unificado</div>
       <nav aria-label="Navegación">
-        <a href="#hub-bridge">Hub Modules</a>
-        <a href="#ar-amp">AR Red</a>
+        <a href="#casos">Casos</a>
+        <a href="#conectores">Conectores</a>
         <a href="#studio">MultiTrack</a>
         <a href="#recordboxs">recordboxs</a>
-        <a href="#afiliados">Afiliados</a>
-        <a href="#cta">Cierre</a>
+        <a href="#ar-amp">AR</a>
+        <a href="#reposteria">Repostería</a>
+        <a href="#cierre">Cobro</a>
       </nav>
     </div>
   </header>
@@ -121,270 +134,299 @@
   <main class="container">
     <section class="card hero">
       <div class="row" style="justify-content:space-between">
-        <span class="badge ok">CONEXIÓN ACTIVA · cybervortex-soluciones-hub.vercel.app</span>
+        <span class="badge ok">COHESIÓN ACTIVA · cybervortex-soluciones-hub.vercel.app</span>
         <div class="row">
-          <input id="roomInput" type="text" value="vortex-sync" style="width:140px" aria-label="Sala" />
+          <input id="refInput" type="text" value="vohvzr-partner" style="width:150px" aria-label="Código de referido" />
+          <input id="roomInput" type="text" value="vortex-core" style="width:130px" aria-label="Sala Sync" />
           <button id="syncBtn" class="ghost">Sync Room</button>
           <span class="status" id="syncStatus">Sync: local</span>
         </div>
       </div>
-      <h1>Infraestructura unificada para convertir tráfico del Hub en operaciones, sonido y partners</h1>
+      <h1>De caso a ingreso: cada acción dispara un conector trazable, bonifica el uso y cierra en Mercado Pago</h1>
       <p>
-        Conecta los módulos del Hub (gestión comercial, Mercado Pago / Point Smart, movilidad, IA, hosting y empleo remoto)
-        con el amplificador AR, decks WAV/320, auditoría <strong>recordboxs</strong> y atribución de afiliados en un mismo HTML.
+        Arquitectura operativa unificada para resolver casos reales de comercio, audio, curaduría USB, realidad aumentada
+        y catálogo con metadata estructurada sin perder atribución.
       </p>
-      <div class="row">
-        <a class="btn-primary" href="https://cybervortex-soluciones-hub.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Hub Oficial</a>
-        <a class="btn-ghost" href="#afiliados">Generar Link Partner</a>
-        <a class="btn-ghost" href="#cta">Solicitar Integración</a>
-      </div>
-    </section>
-
-    <!-- PUENTE CON EL HUB -->
-    <section class="card" id="hub-bridge">
-      <div class="deck-head">
-        <h2>I. Puente de Conversión — Módulos del Hub</h2>
-        <select id="hubFilter" aria-label="Filtrar módulos">
-          <option value="all">Todos los rubros</option>
-          <option value="comercio">Comercios y Cobros</option>
-          <option value="tech">IA, Hosting y Remoto</option>
-        </select>
-      </div>
-      <div class="grid-3" id="hubGrid"></div>
-    </section>
-
-    <!-- AMPLIFICADOR AR -->
-    <section class="card" id="ar-amp">
-      <div class="deck-head">
-        <h2>II. Amplificador en Red (AR) &amp; Beneficio por Creación</h2>
-        <span class="badge" id="ampBadge">Amplitud: 1.00x</span>
-      </div>
-      <div class="ar-stage">
-        <video id="arVideo" autoplay playsinline muted></video>
-        <canvas id="arCanvas"></canvas>
-        <div class="ar-hud">
-          <button id="camBtn" class="primary">Cámara AR</button>
-          <button id="pulseBtn" class="ghost">Emitir Pulso (+15 XP)</button>
-        </div>
-      </div>
-      <div class="grid-3" style="margin-top:12px">
-        <div class="card" style="padding:12px"><p>XP de Ecosistema</p><div class="metric" id="xpVal">100</div></div>
-        <div class="card" style="padding:12px"><p>Pulsos Sincronizados</p><div class="metric" id="pulseVal">0</div></div>
-        <div class="card" style="padding:12px"><p>Estado del Hub</p><div class="metric" style="font-size:1rem; color:var(--ok)">Enlace listo</div></div>
-      </div>
-    </section>
-
-    <!-- MULTITRACK WAV / 320 -->
-    <section class="card" id="studio">
-      <div class="deck-head">
-        <h2>III. MultiTrack Mix Hub — Estándar WAV / MP3 320</h2>
-        <label class="row" style="cursor:pointer">
-          <span class="badge">Subir WAV / FLAC / MP3</span>
-          <input id="fileInput" type="file" accept=".wav,.flac,.aiff,.mp3,.ogg,audio/*" multiple hidden />
-        </label>
-      </div>
-      <div class="row" style="margin-bottom:10px">
-        <select id="targetDeck">
-          <option value="A">Deck A</option>
-          <option value="B">Deck B</option>
-          <option value="C">Track C (Stem/FX)</option>
-        </select>
-        <label class="row" style="cursor:pointer; font-size:0.84rem; color:var(--muted)">
-          <input type="checkbox" id="strictToggle" checked />
-          Bloquear &lt; 320 kbps
-        </label>
-        <button id="recBtn" class="ghost">Grabar Master</button>
-      </div>
       <div class="grid-3">
-        <div class="card" style="padding:12px">
-          <div class="deck-head"><strong>Deck A</strong><span class="badge" id="nameA">Vacío</span><span class="badge" id="qA">--</span></div>
-          <div class="row"><button class="playBtn" data-deck="A">Play/Pause</button><button class="cueBtn" data-deck="A">Cue 0s</button></div>
-          <div class="ctrl"><span>Gain</span><input type="range" min="0" max="1.5" step="0.01" value="1" class="gain" data-deck="A" /><span>1.00</span></div>
-        </div>
-        <div class="card" style="padding:12px">
-          <div class="deck-head"><strong>Deck B</strong><span class="badge" id="nameB">Vacío</span><span class="badge" id="qB">--</span></div>
-          <div class="row"><button class="playBtn" data-deck="B">Play/Pause</button><button class="cueBtn" data-deck="B">Cue 0s</button></div>
-          <div class="ctrl"><span>Gain</span><input type="range" min="0" max="1.5" step="0.01" value="1" class="gain" data-deck="B" /><span>1.00</span></div>
-        </div>
-        <div class="card" style="padding:12px">
-          <div class="deck-head"><strong>Track C</strong><span class="badge" id="nameC">Vacío</span><span class="badge" id="qC">--</span></div>
-          <div class="row"><button class="playBtn" data-deck="C">Play/Pause</button><button class="cueBtn" data-deck="C">Cue 0s</button></div>
-          <div class="ctrl"><span>Gain</span><input type="range" min="0" max="1.5" step="0.01" value="0.8" class="gain" data-deck="C" /><span>0.80</span></div>
-        </div>
-      </div>
-      <div class="ctrl" style="margin-top:10px">
-        <strong>Crossfader A↔B</strong>
-        <input id="xfader" type="range" min="0" max="1" step="0.01" value="0.5" />
-        <span id="xfVal">0.50</span>
+        <div class="card" style="padding:12px"><p>Acciones Trazadas</p><div class="metric" id="mActions">0</div></div>
+        <div class="card" style="padding:12px"><p>Créditos de Uso (Canje)</p><div class="metric" id="mCredits">0</div></div>
+        <div class="card" style="padding:12px"><p>Órdenes / Leads</p><div class="metric" id="mLeads">0</div></div>
       </div>
     </section>
 
-    <!-- RECORDBOXS -->
-    <section class="card" id="recordboxs">
+    <!-- RESOLUCIÓN DE CASOS -->
+    <section class="card" id="casos">
       <div class="deck-head">
-        <h2>IV. recordboxs — Setlist y Auditoría USB</h2>
-        <button id="exportRbBtn" class="ghost">Exportar JSON</button>
+        <h2>I. Motor de Resolución de Casos (Acción → Conector → Bonificación)</h2>
+        <span class="badge">Flujo Generativo</span>
       </div>
-      <div class="row">
-        <input id="rbTitle" type="text" placeholder="Track" />
-        <select id="rbFmt">
-          <option value="WAV 24-bit">WAV 24-bit</option>
-          <option value="MP3 320 kbps">MP3 320 kbps</option>
-          <option value="MP3 128 kbps">MP3 128 kbps (Descarte)</option>
+      <div class="row" style="margin-bottom:12px">
+        <select id="caseType" aria-label="Tipo de caso">
+          <option value="gestion">Caso Comercio: Stock, facturación y socio #VOHVZR</option>
+          <option value="cobros">Caso Cobros: Mercado Pago y Point Smart en reparto</option>
+          <option value="audio">Caso Cabina: Auditoría WAV/320 + pack master</option>
+          <option value="reposteria">Caso Taller: Lote, costos y metadata JSON-LD</option>
+          <option value="infra">Caso Web: Hosting, dominio y automatización 24/7</option>
         </select>
-        <button id="addRbBtn" class="primary">Agregar</button>
+        <input id="caseNote" type="text" placeholder="Contexto del caso (ej: 500 productos, 2 motos, lote 14)" style="flex:1; min-width:220px" />
+        <button id="solveCaseBtn" class="primary">Resolver y Activar Conector</button>
       </div>
-      <table>
-        <thead><tr><th>Track</th><th>Formato</th><th>Estado</th></tr></thead>
-        <tbody id="rbBody"></tbody>
-      </table>
-    </section>
-
-    <!-- AFILIADOS -->
-    <section class="card" id="afiliados">
-      <h2>V. Afiliados UTM y Retroalimentación en Vivo</h2>
-      <div class="row">
-        <input id="affCode" type="text" value="vohvzr-partner" />
-        <select id="affCamp">
-          <option value="hub_gestion">Gestión Online</option>
-          <option value="mp_point_smart">Mercado Pago Point</option>
-          <option value="wizhosting_ar">WizHosting</option>
-        </select>
-        <button id="genAffBtn" class="primary">Generar link</button>
-        <button id="copyAffBtn" type="button">Copiar</button>
-        <button id="simAffBtn" type="button" class="ghost">Simular clic</button>
-      </div>
-      <div class="row" style="margin-top:10px">
-        <input id="affUrl" type="url" readonly style="flex:1; min-width:260px" />
-      </div>
-      <div class="grid-3" style="margin-top:12px">
-        <div class="card" style="padding:12px"><p>Clics</p><div class="metric" id="mClicks">0</div></div>
-        <div class="card" style="padding:12px"><p>Leads / CTA</p><div class="metric" id="mLeads">0</div></div>
-        <div class="card" style="padding:12px"><p>Conversión</p><div class="metric" id="mConv">0.0%</div></div>
+      <div class="card" style="padding:14px; background:var(--surface-2)">
+        <div class="row" style="justify-content:space-between">
+          <strong id="caseOutTitle">Listo para resolver</strong>
+          <span class="badge ok" id="caseOutReward">+0 créditos de uso</span>
+        </div>
+        <p id="caseOutSteps" style="margin-top:8px">Elegí un caso y ejecutá el conector para generar el enlace con UTM y el plan de cierre.</p>
+        <div class="row" style="margin-top:10px">
+          <a id="caseOutLink" class="btn-primary" href="https://cybervortex-soluciones-hub.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Enlace Conectado</a>
+          <button id="caseCopyBtn" class="ghost" type="button">Copiar Resolución</button>
+        </div>
       </div>
     </section>
 
-    <!-- CIERRE -->
-    <section class="card" id="cta">
-      <h2>VI. Cierre Operativo Conjunto</h2>
-      <form id="ctaForm" class="row">
+    <!-- CONECTORES DE ACCIÓN -->
+    <section class="card" id="conectores">
+      <div class="deck-head">
+        <h2>II. Conectores de Ingreso por Acción</h2>
+        <button id="exportLogBtn" class="ghost">Exportar Log JSON</button>
+      </div>
+      <div class="grid-3" id="connectorsGrid"></div>
+    </section>
+
+    <!-- MULTITRACK & RECORDBOXS -->
+    <section class="grid-2">
+      <div class="card" id="studio">
+        <div class="deck-head">
+          <h2>III. MultiTrack Mix Hub</h2>
+          <label class="row" style="cursor:pointer">
+            <span class="badge">Subir WAV / MP3</span>
+            <input id="fileInput" type="file" accept=".wav,.flac,.aiff,.mp3,.ogg,audio/*" multiple hidden />
+          </label>
+        </div>
+        <div class="row" style="margin-bottom:8px">
+          <select id="targetDeck"><option value="A">Deck A</option><option value="B">Deck B</option><option value="C">Track C</option></select>
+          <label class="row" style="font-size:0.82rem; color:var(--muted)"><input type="checkbox" id="strictToggle" checked /> Bloquear &lt; 320</label>
+          <button id="recBtn" class="ghost">Grabar</button>
+        </div>
+        <div class="row">
+          <button class="playBtn" data-deck="A">Play A</button>
+          <button class="playBtn" data-deck="B">Play B</button>
+          <button class="playBtn" data-deck="C">Play C</button>
+          <span class="badge" id="qA">A:--</span>
+          <span class="badge" id="qB">B:--</span>
+          <span class="badge" id="qC">C:--</span>
+        </div>
+        <div class="ctrl"><strong>Crossfader</strong><input id="xfader" type="range" min="0" max="1" step="0.01" value="0.5" /><span id="xfVal">0.50</span></div>
+      </div>
+
+      <div class="card" id="recordboxs">
+        <div class="deck-head">
+          <h2>IV. recordboxs (USB Audit)</h2>
+          <button id="exportRbBtn" class="ghost">Exportar JSON</button>
+        </div>
+        <div class="row">
+          <input id="rbTitle" type="text" placeholder="Track" style="flex:1" />
+          <select id="rbFmt">
+            <option value="WAV 24-bit">WAV 24-bit</option>
+            <option value="MP3 320 kbps">MP3 320 kbps</option>
+            <option value="MP3 128 kbps">MP3 128 kbps</option>
+          </select>
+          <button id="addRbBtn" class="primary">+ Cola</button>
+        </div>
+        <table>
+          <thead><tr><th>Track</th><th>Formato</th><th>Estado</th></tr></thead>
+          <tbody id="rbBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- AR + REPOSTERÍA CON METADATA -->
+    <section class="grid-2">
+      <div class="card" id="ar-amp">
+        <div class="deck-head"><h2>V. Amplificador AR</h2><span class="badge" id="ampBadge">1.00x</span></div>
+        <div class="ar-stage">
+          <video id="arVideo" autoplay playsinline muted></video>
+          <canvas id="arCanvas"></canvas>
+          <div class="ar-hud">
+            <button id="camBtn" class="primary">Cámara</button>
+            <button id="pulseBtn" class="ghost">Pulso (+10 créditos)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="reposteria">
+        <div class="deck-head"><h2>VI. Repostería &amp; Metadata Viva</h2><button id="exportMetaBtn" class="ghost">JSON-LD</button></div>
+        <div class="row" style="margin-bottom:8px">
+          <input id="cakeName" type="text" placeholder="Producto / Lote" style="flex:1" />
+          <input id="cakePrice" type="text" placeholder="Precio ARS" style="width:120px" />
+          <button id="addCakeBtn" class="primary">+ Ítem</button>
+        </div>
+        <pre id="metaPreview"></pre>
+      </div>
+    </section>
+
+    <!-- CIERRE DE COBRO -->
+    <section class="card" id="cierre">
+      <h2>VII. Cierre Operativo y Liquidación</h2>
+      <p>Generá el resumen de orden con código de socio, créditos de uso aplicados y cobro local en Argentina por Mercado Pago.</p>
+      <form id="orderForm" class="row" style="margin-top:10px">
         <select id="planSel">
           <option value="Gestión + Point Smart">Gestión + Point Smart</option>
-          <option value="Hub + Ecosistema AR">Hub + Ecosistema AR</option>
-          <option value="Partner / Afiliados">Partner / Afiliados</option>
+          <option value="Pack Audio WAV/320 + recordboxs">Pack Audio WAV/320 + recordboxs</option>
+          <option value="Taller Repostería + JSON-LD">Taller Repostería + JSON-LD</option>
+          <option value="Implementación Hub Completa">Implementación Hub Completa</option>
         </select>
-        <input id="clientEmail" type="email" required placeholder="correo@ejemplo.com" />
+        <input id="clientEmail" type="email" required placeholder="cliente@correo.com" />
         <button type="submit" class="primary">Generar orden y copiar</button>
       </form>
-      <div class="status" id="ctaStatus" style="margin-top:10px"></div>
+      <div class="status" id="orderStatus" style="margin-top:8px"></div>
     </section>
 
     <footer>
       <span>Hub: cybervortex-soluciones-hub.vercel.app</span>
-      <span>Contacto: cybervortex.contacto@gmail.com</span>
+      <span>Contacto: cybervortex.contacto@gmail.com · Mercado Pago AR</span>
     </footer>
   </main>
 
   <script>
-    const HUB_URL = "https://cybervortex-soluciones-hub.vercel.app/";
-    const modules = [
-      { title: "Sistema de Gestión Online", area: "comercio", note: "Stock, facturación y socio #VOHVZR.", cta: "Consultar Hub" },
-      { title: "Mercado Pago & Point Smart", area: "comercio", note: "Cobros online y presencial en reparto.", cta: "Ver Cobros" },
-      { title: "Movilidad y Delivery", area: "comercio", note: "App personalizada para flotas y zonas.", cta: "Explorar" },
-      { title: "IA 24/7, Hosting y Remoto", area: "tech", note: "Automatización, WizHosting y vacantes tech.", cta: "Abrir Módulos" }
+    const HUB_BASE = "https://cybervortex-soluciones-hub.vercel.app/";
+    const STORAGE_KEY = "cv_unified_v1";
+
+    const state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || {
+      actions: 0,
+      credits: 0,
+      leads: 0,
+      log: [],
+      cakes: [{ name: "Torta red velvet 2 kg", price: "ARS 42000" }]
+    };
+    const save = () => localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+
+    const connectors = [
+      { id: "gestion", title: "Gestión Online (#VOHVZR)", camp: "hub_gestion", reward: 20, perk: "Bonifica 20 créditos en implementación", cta: "Activar Gestión" },
+      { id: "cobros", title: "Mercado Pago & Point Smart", camp: "mp_point_smart", reward: 25, perk: "Bonifica 25 créditos en kit de cobro", cta: "Pedir Point Smart" },
+      { id: "infra", title: "Hosting & IA 24/7", camp: "wizhosting_ai", reward: 15, perk: "Bonifica 15 créditos en setup web", cta: "Ver Hosting/IA" },
+      { id: "audio", title: "Pack Master WAV / 320", camp: "wav_320_pack", reward: 30, perk: "Desbloquea revisión de setlist", cta: "Ir a Audio" },
+      { id: "reposteria", title: "Catálogo JSON-LD Taller", camp: "bakery_schema", reward: 15, perk: "Bonifica plantilla de lotes", cta: "Ir a Taller" },
+      { id: "partner", title: "Programa de Partners", camp: "partner_network", reward: 35, perk: "Comisión + prioridad en directorio", cta: "Sumar Partner" }
     ];
 
-    function renderHub() {
-      const f = document.getElementById("hubFilter").value;
-      const g = document.getElementById("hubGrid");
-      g.innerHTML = "";
-      modules.filter(m => f === "all" || m.area === f).forEach(m => {
-        const el = document.createElement("div");
-        el.className = "card";
-        el.style.padding = "14px";
-        el.innerHTML = `
-          <span class="badge">${m.area.toUpperCase()}</span>
-          <strong style="display:block; margin-top:6px">${m.title}</strong>
-          <p style="margin:6px 0 10px">${m.note}</p>
-          <a class="btn-ghost" href="${HUB_URL}" target="_blank" rel="noopener noreferrer" onclick="recordAff('click', false)">${m.cta} →</a>
-        `;
-        g.appendChild(el);
-      });
+    function buildTrackedUrl(camp, actionId) {
+      const ref = (document.getElementById("refInput").value || "vohvzr-partner").trim().toLowerCase().replace(/[^a-z0-9_-]/g, "-");
+      return `${HUB_BASE}?ref=${encodeURIComponent(ref)}&utm_source=unified_hub&utm_campaign=${encodeURIComponent(camp)}&utm_content=${encodeURIComponent(actionId)}`;
     }
-    document.getElementById("hubFilter").addEventListener("change", renderHub);
-    renderHub();
 
-    // Sync
     let channel = null;
     function connectRoom() {
-      const room = (document.getElementById("roomInput").value || "vortex-sync").trim();
+      const room = (document.getElementById("roomInput").value || "vortex-core").trim();
       if (channel) channel.close();
-      channel = new BroadcastChannel("vortex-hub-" + room);
+      channel = new BroadcastChannel("cv-unified-" + room);
       channel.onmessage = (ev) => {
         const m = ev.data || {};
-        if (m.type === "pulse") bumpPulse(true);
-        if (m.type === "aff") recordAff(m.event, true);
+        if (m.type === "action") applyAction(m.id, m.camp, m.reward, true);
         if (m.type === "xf") { document.getElementById("xfader").value = m.value; applyXf(m.value); }
       };
       document.getElementById("syncStatus").textContent = "Sync: " + room;
     }
     function broadcast(m) { if (channel) channel.postMessage(m); }
-    document.getElementById("syncBtn").addEventListener("click", connectRoom);
+    document.getElementById("syncBtn").onclick = connectRoom;
     connectRoom();
 
-    // AR Canvas
-    const canvas = document.getElementById("arCanvas"), cctx = canvas.getContext("2d"), video = document.getElementById("arVideo");
-    let pulses = 0, xp = 100, boost = 0, stream = null;
-    function resize() { const r = canvas.parentElement.getBoundingClientRect(); canvas.width = Math.max(300, r.width); canvas.height = Math.max(220, r.height); }
-    window.addEventListener("resize", resize); resize();
-    function bumpPulse(fromSync = false) {
-      pulses += 1; xp += 15; boost = 1;
-      document.getElementById("pulseVal").textContent = String(pulses);
-      document.getElementById("xpVal").textContent = String(xp);
-      document.getElementById("ampBadge").textContent = "Amplitud: " + (1 + Math.min(2.5, pulses * 0.05)).toFixed(2) + "x";
-      if (!fromSync) broadcast({ type: "pulse" });
+    function renderMetrics() {
+      document.getElementById("mActions").textContent = String(state.actions);
+      document.getElementById("mCredits").textContent = String(state.credits);
+      document.getElementById("mLeads").textContent = String(state.leads);
     }
-    document.getElementById("pulseBtn").addEventListener("click", () => bumpPulse(false));
-    document.getElementById("camBtn").addEventListener("click", async () => {
-      if (stream) { stream.getTracks().forEach(t => t.stop()); stream = null; video.srcObject = null; return; }
-      try { stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false }); video.srcObject = stream; } catch {}
-    });
-    function loopAR(t) {
-      const w = canvas.width, h = canvas.height, cx = w / 2, cy = h / 2;
-      cctx.clearRect(0, 0, w, h);
-      const amp = 1 + boost * 0.4; boost *= 0.94;
-      cctx.strokeStyle = "rgba(56,189,248,0.75)"; cctx.lineWidth = 2;
-      [1, 2, 3].forEach(i => { cctx.beginPath(); cctx.arc(cx, cy, Math.min(w, h) * 0.13 * i * amp, 0, Math.PI * 2); cctx.stroke(); });
-      requestAnimationFrame(loopAR);
-    }
-    requestAnimationFrame(loopAR);
 
-    // Audio
+    function applyAction(id, camp, reward, fromSync = false) {
+      state.actions += 1;
+      state.credits += reward;
+      state.log.unshift({ ts: new Date().toISOString(), id, camp, reward, url: buildTrackedUrl(camp, id) });
+      state.log = state.log.slice(0, 100);
+      save();
+      renderMetrics();
+      if (!fromSync) broadcast({ type: "action", id, camp, reward });
+    }
+
+    function renderConnectors() {
+      const g = document.getElementById("connectorsGrid");
+      g.innerHTML = "";
+      connectors.forEach(c => {
+        const url = buildTrackedUrl(c.camp, c.id);
+        const div = document.createElement("div");
+        div.className = "card";
+        div.style.padding = "14px";
+        div.innerHTML = `
+          <span class="badge">+${c.reward} créditos</span>
+          <strong style="display:block; margin-top:6px">${c.title}</strong>
+          <p style="margin:6px 0 10px">${c.perk}</p>
+          <a class="btn-ghost" href="${url}" target="_blank" rel="noopener noreferrer" data-cid="${c.id}">${c.cta} →</a>
+        `;
+        div.querySelector("a").addEventListener("click", () => applyAction(c.id, c.camp, c.reward, false));
+        g.appendChild(div);
+      });
+    }
+    document.getElementById("refInput").addEventListener("input", renderConnectors);
+    renderConnectors();
+
+    // Resolución de casos
+    const casePlaybooks = {
+      gestion: { title: "Alta de Gestión + Socio #VOHVZR", camp: "hub_gestion", reward: 25, steps: "1) Validar catálogo y listas. 2) Abrir enlace con ref. 3) Aplicar créditos en implementación y cerrar por correo." },
+      cobros: { title: "Circuito Mercado Pago + Point Smart", camp: "mp_point_smart", reward: 25, steps: "1) Definir cajas/motos. 2) Activar enlace de cobro. 3) Registrar comprobantes en liquidación." },
+      audio: { title: "Auditoría WAV/320 + Curaduría USB", camp: "wav_320_pack", reward: 30, steps: "1) Bloquear <320 kbps en MultiTrack. 2) Exportar setlist en recordboxs. 3) Canjear créditos en pack master." },
+      reposteria: { title: "Lote, Costos y Metadata JSON-LD", camp: "bakery_schema", reward: 20, steps: "1) Cargar producto y precio en Taller. 2) Exportar JSON-LD. 3) Compartir cotización con Mercado Pago." },
+      infra: { title: "Despliegue Web + Automatización 24/7", camp: "wizhosting_ai", reward: 20, steps: "1) Revisar dominio y sala Sync. 2) Abrir conector de hosting. 3) Consolidar leads en el cierre." }
+    };
+
+    let lastCaseText = "";
+    document.getElementById("solveCaseBtn").onclick = () => {
+      const key = document.getElementById("caseType").value;
+      const note = document.getElementById("caseNote").value.trim() || "Sin nota adicional";
+      const pb = casePlaybooks[key];
+      const url = buildTrackedUrl(pb.camp, "caso_" + key);
+      applyAction("caso_" + key, pb.camp, pb.reward, false);
+      document.getElementById("caseOutTitle").textContent = `${pb.title} — ${note}`;
+      document.getElementById("caseOutReward").textContent = `+${pb.reward} créditos de uso`;
+      document.getElementById("caseOutSteps").textContent = pb.steps;
+      const a = document.getElementById("caseOutLink");
+      a.href = url;
+      lastCaseText = `${pb.title} | Nota: ${note} | Link: ${url} | Créditos acumulados: ${state.credits}`;
+    };
+    document.getElementById("caseCopyBtn").onclick = () => {
+      if (lastCaseText) navigator.clipboard?.writeText(lastCaseText).catch(() => {});
+    };
+
+    // Audio MultiTrack
     const AudioCtx = window.AudioContext || window.webkitAudioContext;
     let ctx, mediaDest, recorder, chunks = [];
-    const decks = {
-      A: { el: new Audio(), gain: 1, nodeGain: null, xfGain: null },
-      B: { el: new Audio(), gain: 1, nodeGain: null, xfGain: null },
-      C: { el: new Audio(), gain: 0.8, nodeGain: null, xfGain: null }
-    };
+    const decks = { A: new Audio(), B: new Audio(), C: new Audio() };
+    const gains = { A: null, B: null, C: null };
+    const xfNodes = { A: null, B: null };
     function initAudio() {
       if (ctx) return;
       ctx = new AudioCtx(); mediaDest = ctx.createMediaStreamDestination();
-      Object.values(decks).forEach(d => {
-        const src = ctx.createMediaElementSource(d.el);
-        d.nodeGain = ctx.createGain(); d.nodeGain.gain.value = d.gain;
-        d.xfGain = ctx.createGain();
-        src.connect(d.nodeGain); d.nodeGain.connect(d.xfGain); d.xfGain.connect(ctx.destination); d.xfGain.connect(mediaDest);
+      ["A", "B", "C"].forEach(k => {
+        const src = ctx.createMediaElementSource(decks[k]);
+        gains[k] = ctx.createGain();
+        src.connect(gains[k]);
+        if (k === "A" || k === "B") {
+          xfNodes[k] = ctx.createGain();
+          gains[k].connect(xfNodes[k]);
+          xfNodes[k].connect(ctx.destination);
+          xfNodes[k].connect(mediaDest);
+        } else {
+          gains[k].connect(ctx.destination);
+          gains[k].connect(mediaDest);
+        }
       });
       applyXf(Number(document.getElementById("xfader").value));
     }
     function applyXf(v) {
       document.getElementById("xfVal").textContent = v.toFixed(2);
       if (!ctx) return;
-      decks.A.xfGain.gain.value = Math.cos(v * Math.PI * 0.5);
-      decks.B.xfGain.gain.value = Math.sin(v * Math.PI * 0.5);
+      xfNodes.A.gain.value = Math.cos(v * Math.PI * 0.5);
+      xfNodes.B.gain.value = Math.sin(v * Math.PI * 0.5);
     }
-    document.getElementById("xfader").addEventListener("input", e => { initAudio(); const v = Number(e.target.value); applyXf(v); broadcast({ type: "xf", value: v }); });
+    document.getElementById("xfader").oninput = e => { initAudio(); const v = Number(e.target.value); applyXf(v); broadcast({ type: "xf", value: v }); };
     function getDur(file) {
       return new Promise(res => {
         const a = document.createElement("audio"), u = URL.createObjectURL(file);
@@ -392,9 +434,105 @@
         a.onerror = () => { URL.revokeObjectURL(u); res(0); }; a.src = u;
       });
     }
-    document.getElementById("fileInput").addEventListener("change", async e => {
+    document.getElementById("fileInput").onchange = async e => {
       const k = document.getElementById("targetDeck").value, strict = document.getElementById("strictToggle").checked;
       for (const file of Array.from(e.target.files || [])) {
         const ext = (file.name.split(".").pop() || "").toLowerCase(), dur = await getDur(file);
-        let label = ext.toUpperCase(), tier = "warn", ok = true;
-        if (["wav", "flac", "aiff"].includes(ex
+        let label = ext.toUpperCase(), ok = true;
+        if (["wav", "flac", "aiff"].includes(ext)) label = ext.toUpperCase();
+        else if (ext === "mp3" && dur > 0) { const kbps = Math.round((file.size * 8) / 1000 / dur); label = `${kbps}k`; ok = kbps >= 315; }
+        if (strict && !ok) { alert(`Bloqueado (<320 kbps): ${file.name}`); continue; }
+        initAudio(); decks[k].src = URL.createObjectURL(file);
+        document.getElementById("q" + k).textContent = `${k}:${label}`;
+        applyAction("audio_load_" + k, "wav_320_pack", 10, false);
+      }
+    };
+    document.querySelectorAll(".playBtn").forEach(b => b.onclick = () => { initAudio(); const el = decks[b.dataset.deck]; el.paused ? el.play().catch(() => {}) : el.pause(); });
+    document.getElementById("recBtn").onclick = e => {
+      initAudio();
+      if (!recorder || recorder.state === "inactive") {
+        chunks = []; recorder = new MediaRecorder(mediaDest.stream);
+        recorder.ondataavailable = ev => chunks.push(ev.data);
+        recorder.onstop = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(chunks, { type: "audio/webm" })); a.download = "vortex-master.webm"; a.click(); };
+        recorder.start(); e.target.textContent = "Detener";
+      } else { recorder.stop(); e.target.textContent = "Grabar"; }
+    };
+
+    // recordboxs
+    const rb = [{ title: "Night Signal", fmt: "WAV 24-bit" }];
+    function renderRb() {
+      const b = document.getElementById("rbBody"); b.innerHTML = "";
+      rb.forEach(t => { const ok = !t.fmt.includes("128"); b.innerHTML += `<tr><td>${t.title}</td><td>${t.fmt}</td><td><span class="badge ${ok ? "ok" : "warn"}">${ok ? "APTO" : "DESC"}</span></td></tr>`; });
+    }
+    document.getElementById("addRbBtn").onclick = () => {
+      const title = document.getElementById("rbTitle").value.trim(); if (!title) return;
+      rb.push({ title, fmt: document.getElementById("rbFmt").value }); document.getElementById("rbTitle").value = "";
+      renderRb(); applyAction("rb_queue", "wav_320_pack", 5, false);
+    };
+    document.getElementById("exportRbBtn").onclick = () => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(rb, null, 2)], { type: "application/json" }));
+      a.download = "recordboxs.json"; a.click();
+    };
+    renderRb();
+
+    // AR Canvas
+    const canvas = document.getElementById("arCanvas"), cctx = canvas.getContext("2d"), video = document.getElementById("arVideo");
+    let boost = 0, stream = null;
+    function resize() { const r = canvas.parentElement.getBoundingClientRect(); canvas.width = Math.max(260, r.width); canvas.height = Math.max(200, r.height); }
+    window.addEventListener("resize", resize); resize();
+    document.getElementById("pulseBtn").onclick = () => { boost = 1; applyAction("ar_pulse", "partner_network", 10, false); };
+    document.getElementById("camBtn").onclick = async () => {
+      if (stream) { stream.getTracks().forEach(t => t.stop()); stream = null; video.srcObject = null; return; }
+      try { stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false }); video.srcObject = stream; } catch {}
+    };
+    function loopAR() {
+      const w = canvas.width, h = canvas.height, cx = w / 2, cy = h / 2;
+      cctx.clearRect(0, 0, w, h); const amp = 1 + boost * 0.35; boost *= 0.94;
+      cctx.strokeStyle = "rgba(56,189,248,0.75)"; cctx.lineWidth = 2;
+      [1, 2, 3].forEach(i => { cctx.beginPath(); cctx.arc(cx, cy, Math.min(w, h) * 0.13 * i * amp, 0, Math.PI * 2); cctx.stroke(); });
+      requestAnimationFrame(loopAR);
+    }
+    requestAnimationFrame(loopAR);
+
+    // Repostería + JSON-LD
+    function renderMeta() {
+      const ld = JSON.parse(document.getElementById("system-jsonld").textContent);
+      ld.hasOfferCatalog = {
+        "@type": "OfferCatalog",
+        name: "Taller de Repostería",
+        itemListElement: state.cakes.map(c => ({ "@type": "Offer", name: c.name, description: c.price }))
+      };
+      document.getElementById("metaPreview").textContent = JSON.stringify(ld, null, 2);
+    }
+    document.getElementById("addCakeBtn").onclick = () => {
+      const name = document.getElementById("cakeName").value.trim(); if (!name) return;
+      const price = document.getElementById("cakePrice").value.trim() || "A cotizar";
+      state.cakes.unshift({ name, price }); save(); renderMeta();
+      document.getElementById("cakeName").value = ""; document.getElementById("cakePrice").value = "";
+      applyAction("bakery_item", "bakery_schema", 10, false);
+    };
+    document.getElementById("exportMetaBtn").onclick = () => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([document.getElementById("metaPreview").textContent], { type: "application/ld+json" }));
+      a.download = "reposteria.jsonld"; a.click();
+    };
+    renderMeta();
+
+    // Exportar log & Cierre
+    document.getElementById("exportLogBtn").onclick = () => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" }));
+      a.download = "cv-unified-log.json"; a.click();
+    };
+    document.getElementById("orderForm").onsubmit = e => {
+      e.preventDefault(); state.leads += 1; save(); renderMetrics();
+      const summary = `Orden Cyber Vortex | Plan: ${document.getElementById("planSel").value} | Ref: ${document.getElementById("refInput").value} | Créditos: ${state.credits} | Cliente: ${document.getElementById("clientEmail").value} | Pago: Mercado Pago AR | Destino: cybervortex.contacto@gmail.com`;
+      navigator.clipboard?.writeText(summary).catch(() => {});
+      document.getElementById("orderStatus").textContent = "Orden copiada. Envíala a cybervortex.contacto@gmail.com para coordinar el cobro.";
+    };
+
+    renderMetrics();
+  </script>
+</body>
+</html>
