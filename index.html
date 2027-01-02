@@ -1,10 +1,10 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cyber Vortex Hub — Sistema Operativo Unificado de Conversión y Casos</title>
-  <meta name="description" content="Sistema unificado en HTML: conectores de acción a enlaces propios, bonificaciones por uso, MultiTrack WAV/320, recordboxs, AR, repostería con JSON-LD y resolución de casos." />
+  <title>Cyber Vortex Hub — Sistema Íntegro, Pilares Judit &amp; MUD Radio</title>
+  <meta name="description" content="Sistema unificado en HTML: Manifiesto Judit, casos y UTM, MultiTrack WAV/320, recordboxs, talleres JSON-LD, MUD Radio, tabla de canje y cierre Mercado Pago AR." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://cybervortex-soluciones-hub.vercel.app/" />
 
@@ -32,7 +32,6 @@
       --accent-2: #a855f7;
       --ok: #22c55e;
       --warn: #f59e0b;
-      --err: #ef4444;
       --border: rgba(255, 255, 255, 0.11);
     }
     * { box-sizing: border-box; }
@@ -41,7 +40,7 @@
       margin: 0;
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       background:
-        radial-gradient(circle at 12% 10%, rgba(56,189,248,0.14), transparent 36%),
+        radial-gradient(circle at 12% 10%, rgba(56,189,248,0.15), transparent 36%),
         radial-gradient(circle at 88% 12%, rgba(168,85,247,0.16), transparent 38%),
         var(--bg);
       color: var(--text);
@@ -50,25 +49,32 @@
     header.nav {
       position: sticky; top: 0; z-index: 30;
       backdrop-filter: blur(12px);
-      background: rgba(7, 11, 20, 0.88);
+      background: rgba(7, 11, 20, 0.92);
       border-bottom: 1px solid var(--border);
     }
     .nav-inner {
-      max-width: 1200px; margin: 0 auto; padding: 12px 20px;
+      max-width: 1220px; margin: 0 auto; padding: 12px 20px;
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
     }
     .brand { font-weight: 700; font-size: 1rem; }
-    nav { display: flex; flex-wrap: wrap; gap: 12px; }
-    nav a { color: var(--muted); text-decoration: none; font-size: 0.86rem; }
-    nav a:hover { color: var(--text); }
-    .container { max-width: 1200px; margin: 0 auto; padding: 20px 20px 56px; display: grid; gap: 18px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tab-btn {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 999px; padding: 6px 12px; font-size: 0.82rem; cursor: pointer;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101a; border: none; font-weight: 700;
+    }
+    .container { max-width: 1220px; margin: 0 auto; padding: 20px 20px 56px; display: grid; gap: 18px; }
     .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; }
     .hero { background: linear-gradient(135deg, rgba(56,189,248,0.14), rgba(168,85,247,0.15)), var(--surface); display: grid; gap: 12px; }
-    h1 { margin: 0; font-size: clamp(1.5rem, 3.2vw, 2.2rem); line-height: 1.15; }
-    h2 { margin: 0 0 8px; font-size: 1.14rem; }
+    h1 { margin: 0; font-size: clamp(1.45rem, 3vw, 2.1rem); line-height: 1.15; }
+    h2 { margin: 0 0 8px; font-size: 1.12rem; }
     p { margin: 0; color: var(--muted); font-size: 0.9rem; }
     .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
     button, input, select, textarea {
       background: var(--surface-2); color: var(--text);
@@ -91,23 +97,27 @@
     }
     .badge.ok { background: var(--ok); color: #05160b; }
     .badge.warn { background: var(--warn); color: #1b1202; }
-    .badge.err { background: var(--err); color: #fff; }
-    .deck-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
-    .ctrl { display: grid; grid-template-columns: 98px 1fr 52px; gap: 8px; align-items: center; margin: 7px 0; font-size: 0.83rem; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-top: 10px; }
-    th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--border); }
-    .metric { font-size: 1.4rem; font-weight: 700; color: var(--accent); margin-top: 4px; }
+    .metric { font-size: 1.35rem; font-weight: 700; color: var(--accent); margin-top: 4px; }
     .status { font-size: 0.82rem; color: var(--ok); }
-    .ar-stage {
-      position: relative; width: 100%; min-height: 220px; border-radius: 14px;
-      overflow: hidden; border: 1px solid var(--border); background: #04070e;
+    .note-box {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 12px; padding: 12px 14px; font-size: 0.85rem; color: var(--text);
     }
-    .ar-stage video, .ar-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .ar-hud { position: relative; z-index: 2; padding: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .pillar {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 13px; display: grid; gap: 6px;
+    }
+    .eq-row { display: grid; grid-template-columns: 110px 1fr 44px; gap: 8px; align-items: center; margin: 8px 0; font-size: 0.84rem; }
+    .feed { display: grid; gap: 6px; max-height: 170px; overflow: auto; margin-top: 10px; }
+    .feed-item { background: var(--surface-2); border-radius: 10px; padding: 8px 12px; font-size: 0.82rem; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; margin-top: 8px; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--border); }
     pre {
       margin: 0; background: #060911; border: 1px solid var(--border); border-radius: 10px;
       padding: 12px; font-size: 0.78rem; overflow-x: auto; color: #dbeafe;
     }
+    [data-panel][hidden] { display: none; }
     footer {
       border-top: 1px solid var(--border); padding-top: 16px;
       display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
@@ -118,112 +128,83 @@
 <body>
   <header class="nav">
     <div class="nav-inner">
-      <div class="brand">Cyber Vortex Hub · Sistema Unificado</div>
-      <nav aria-label="Navegación">
-        <a href="#casos">Casos</a>
-        <a href="#conectores">Conectores</a>
-        <a href="#studio">MultiTrack</a>
-        <a href="#recordboxs">recordboxs</a>
-        <a href="#ar-amp">AR</a>
-        <a href="#reposteria">Repostería</a>
-        <a href="#cierre">Cobro</a>
-      </nav>
+      <div class="brand">Cyber Vortex Hub · Íntegro</div>
+      <div class="tabs" role="tablist" aria-label="Módulos por audiencia y función">
+        <button class="tab-btn active" data-tab="all" role="tab">Todo</button>
+        <button class="tab-btn" data-tab="comercios" role="tab">Comercios &amp; Casos</button>
+        <button class="tab-btn" data-tab="djs" role="tab">DJs &amp; USB</button>
+        <button class="tab-btn" data-tab="talleres" role="tab">Talleres JSON-LD</button>
+        <button class="tab-btn" data-tab="mud" role="tab">MUD &amp; Judit</button>
+        <button class="tab-btn" data-tab="cobro" role="tab">Cierre &amp; Canje</button>
+      </div>
     </div>
   </header>
 
   <main class="container">
     <section class="card hero">
       <div class="row" style="justify-content:space-between">
-        <span class="badge ok">COHESIÓN ACTIVA · cybervortex-soluciones-hub.vercel.app</span>
+        <span class="badge ok">SISTEMA ÍNTEGRO · cybervortex-soluciones-hub.vercel.app</span>
         <div class="row">
-          <input id="refInput" type="text" value="vohvzr-partner" style="width:150px" aria-label="Código de referido" />
+          <input id="refInput" type="text" value="vohvzr-partner" style="width:150px" aria-label="Código ref" />
           <input id="roomInput" type="text" value="vortex-core" style="width:130px" aria-label="Sala Sync" />
           <button id="syncBtn" class="ghost">Sync Room</button>
           <span class="status" id="syncStatus">Sync: local</span>
         </div>
       </div>
-      <h1>De caso a ingreso: cada acción dispara un conector trazable, bonifica el uso y cierra en Mercado Pago</h1>
-      <p>
-        Arquitectura operativa unificada para resolver casos reales de comercio, audio, curaduría USB, realidad aumentada
-        y catálogo con metadata estructurada sin perder atribución.
-      </p>
+      <h1>Criterio claro, acción trazable y cierre real: el Hub unificado en clave Judit</h1>
+      <div class="note-box">
+        <strong>Regla práctica de monetización:</strong> en el navegador solo se miden señales y créditos de canje; el ingreso real se consolida cuando el usuario abre el enlace de socio/checkout o envía el resumen de cierre y se valida el pago fuera de la pestaña.
+      </div>
       <div class="grid-3">
-        <div class="card" style="padding:12px"><p>Acciones Trazadas</p><div class="metric" id="mActions">0</div></div>
-        <div class="card" style="padding:12px"><p>Créditos de Uso (Canje)</p><div class="metric" id="mCredits">0</div></div>
-        <div class="card" style="padding:12px"><p>Órdenes / Leads</p><div class="metric" id="mLeads">0</div></div>
+        <div class="card" style="padding:12px"><p>Señales / Acciones</p><div class="metric" id="mActions">0</div></div>
+        <div class="card" style="padding:12px"><p>Créditos de canje</p><div class="metric" id="mCredits">0</div></div>
+        <div class="card" style="padding:12px"><p>Resúmenes enviados</p><div class="metric" id="mLeads">0</div></div>
       </div>
     </section>
 
-    <!-- RESOLUCIÓN DE CASOS -->
-    <section class="card" id="casos">
-      <div class="deck-head">
-        <h2>I. Motor de Resolución de Casos (Acción → Conector → Bonificación)</h2>
-        <span class="badge">Flujo Generativo</span>
-      </div>
-      <div class="row" style="margin-bottom:12px">
-        <select id="caseType" aria-label="Tipo de caso">
-          <option value="gestion">Caso Comercio: Stock, facturación y socio #VOHVZR</option>
-          <option value="cobros">Caso Cobros: Mercado Pago y Point Smart en reparto</option>
-          <option value="audio">Caso Cabina: Auditoría WAV/320 + pack master</option>
-          <option value="reposteria">Caso Taller: Lote, costos y metadata JSON-LD</option>
-          <option value="infra">Caso Web: Hosting, dominio y automatización 24/7</option>
+    <!-- COMERCIOS & CASOS -->
+    <section class="card" data-panel="comercios all">
+      <h2>I. Comercios — Casos, Conectores UTM y Cobros</h2>
+      <div class="row" style="margin-bottom:10px">
+        <select id="caseType" aria-label="Caso">
+          <option value="gestion">Comercio: stock, facturación y socio #VOHVZR</option>
+          <option value="cobros">Comercio: Mercado Pago y Point Smart</option>
+          <option value="audio">DJ: auditoría WAV/320 y pack master</option>
+          <option value="reposteria">Taller: lotes, costos y JSON-LD</option>
         </select>
-        <input id="caseNote" type="text" placeholder="Contexto del caso (ej: 500 productos, 2 motos, lote 14)" style="flex:1; min-width:220px" />
-        <button id="solveCaseBtn" class="primary">Resolver y Activar Conector</button>
+        <input id="caseNote" type="text" placeholder="Contexto (ej: 2 cajas, reparto local, lote 14)" style="flex:1; min-width:190px" />
+        <button id="solveCaseBtn" class="primary">Resolver (+20 créditos)</button>
       </div>
-      <div class="card" style="padding:14px; background:var(--surface-2)">
-        <div class="row" style="justify-content:space-between">
-          <strong id="caseOutTitle">Listo para resolver</strong>
-          <span class="badge ok" id="caseOutReward">+0 créditos de uso</span>
-        </div>
-        <p id="caseOutSteps" style="margin-top:8px">Elegí un caso y ejecutá el conector para generar el enlace con UTM y el plan de cierre.</p>
-        <div class="row" style="margin-top:10px">
-          <a id="caseOutLink" class="btn-primary" href="https://cybervortex-soluciones-hub.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Enlace Conectado</a>
-          <button id="caseCopyBtn" class="ghost" type="button">Copiar Resolución</button>
-        </div>
+      <div class="row">
+        <a id="caseOutLink" class="btn-primary" href="https://cybervortex-soluciones-hub.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Checkout / Enlace Socio</a>
+        <span class="status" id="caseOutStatus">Sin caso resuelto aún</span>
       </div>
+      <div class="grid-3" id="connectorsGrid" style="margin-top:12px"></div>
     </section>
 
-    <!-- CONECTORES DE ACCIÓN -->
-    <section class="card" id="conectores">
-      <div class="deck-head">
-        <h2>II. Conectores de Ingreso por Acción</h2>
-        <button id="exportLogBtn" class="ghost">Exportar Log JSON</button>
-      </div>
-      <div class="grid-3" id="connectorsGrid"></div>
-    </section>
-
-    <!-- MULTITRACK & RECORDBOXS -->
-    <section class="grid-2">
-      <div class="card" id="studio">
-        <div class="deck-head">
-          <h2>III. MultiTrack Mix Hub</h2>
+    <!-- DJS & USB -->
+    <section class="grid-2" data-panel="djs all">
+      <div class="card">
+        <h2>II. DJs — MultiTrack &amp; Estándar WAV/320</h2>
+        <div class="row" style="margin-bottom:8px">
           <label class="row" style="cursor:pointer">
-            <span class="badge">Subir WAV / MP3</span>
+            <span class="badge">Subir pista</span>
             <input id="fileInput" type="file" accept=".wav,.flac,.aiff,.mp3,.ogg,audio/*" multiple hidden />
           </label>
-        </div>
-        <div class="row" style="margin-bottom:8px">
-          <select id="targetDeck"><option value="A">Deck A</option><option value="B">Deck B</option><option value="C">Track C</option></select>
           <label class="row" style="font-size:0.82rem; color:var(--muted)"><input type="checkbox" id="strictToggle" checked /> Bloquear &lt; 320</label>
           <button id="recBtn" class="ghost">Grabar</button>
         </div>
         <div class="row">
           <button class="playBtn" data-deck="A">Play A</button>
           <button class="playBtn" data-deck="B">Play B</button>
-          <button class="playBtn" data-deck="C">Play C</button>
           <span class="badge" id="qA">A:--</span>
           <span class="badge" id="qB">B:--</span>
-          <span class="badge" id="qC">C:--</span>
         </div>
-        <div class="ctrl"><strong>Crossfader</strong><input id="xfader" type="range" min="0" max="1" step="0.01" value="0.5" /><span id="xfVal">0.50</span></div>
+        <div class="eq-row"><span>Crossfader</span><input id="xfader" type="range" min="0" max="1" step="0.01" value="0.5" /><span id="xfVal">0.50</span></div>
       </div>
 
-      <div class="card" id="recordboxs">
-        <div class="deck-head">
-          <h2>IV. recordboxs (USB Audit)</h2>
-          <button id="exportRbBtn" class="ghost">Exportar JSON</button>
-        </div>
+      <div class="card">
+        <h2>III. DJs — recordboxs (Auditoría USB)</h2>
         <div class="row">
           <input id="rbTitle" type="text" placeholder="Track" style="flex:1" />
           <select id="rbFmt">
@@ -240,44 +221,84 @@
       </div>
     </section>
 
-    <!-- AR + REPOSTERÍA CON METADATA -->
-    <section class="grid-2">
-      <div class="card" id="ar-amp">
-        <div class="deck-head"><h2>V. Amplificador AR</h2><span class="badge" id="ampBadge">1.00x</span></div>
-        <div class="ar-stage">
-          <video id="arVideo" autoplay playsinline muted></video>
-          <canvas id="arCanvas"></canvas>
-          <div class="ar-hud">
-            <button id="camBtn" class="primary">Cámara</button>
-            <button id="pulseBtn" class="ghost">Pulso (+10 créditos)</button>
-          </div>
-        </div>
+    <!-- TALLERES JSON-LD -->
+    <section class="card" data-panel="talleres all">
+      <div class="row" style="justify-content:space-between; margin-bottom:8px">
+        <h2>IV. Talleres — Catálogo &amp; Metadata Viva (JSON-LD)</h2>
+        <button id="exportMetaBtn" class="ghost">Exportar JSON-LD</button>
       </div>
+      <div class="row" style="margin-bottom:8px">
+        <input id="cakeName" type="text" placeholder="Producto / Lote / Pieza" style="flex:1" />
+        <input id="cakePrice" type="text" placeholder="Precio ARS" style="width:130px" />
+        <button id="addCakeBtn" class="primary">+ Ítem</button>
+      </div>
+      <pre id="metaPreview"></pre>
+    </section>
 
-      <div class="card" id="reposteria">
-        <div class="deck-head"><h2>VI. Repostería &amp; Metadata Viva</h2><button id="exportMetaBtn" class="ghost">JSON-LD</button></div>
-        <div class="row" style="margin-bottom:8px">
-          <input id="cakeName" type="text" placeholder="Producto / Lote" style="flex:1" />
-          <input id="cakePrice" type="text" placeholder="Precio ARS" style="width:120px" />
-          <button id="addCakeBtn" class="primary">+ Ítem</button>
-        </div>
-        <pre id="metaPreview"></pre>
+    <!-- MUD RADIO, PILARES JUDIT & MANUSCRITO -->
+    <section class="card" data-panel="mud all">
+      <h2>V. Pilares Judit — Estrategia Asimétrica Aplicada</h2>
+      <div class="grid-4" style="margin-top:10px">
+        <div class="pillar"><span class="badge">1. Muralla</span><strong>Criterio sin ruido</strong><p>Filtro WAV/320, privacidad en correo y créditos de canje claros.</p></div>
+        <div class="pillar"><span class="badge">2. Presencia</span><strong>Alto contraste</strong><p>JSON-LD vivo, pestañas por audiencia y orden visual en Vercel.</p></div>
+        <div class="pillar"><span class="badge">3. Atribución</span><strong>Rastro limpio</strong><p>Cada enlace conserva ref, UTM y sala compartida sin diluir origen.</p></div>
+        <div class="pillar"><span class="badge">4. Corte limpio</span><strong>Cierre verificable</strong><p>Resumen copiable con tramo de canje y validación Mercado Pago.</p></div>
       </div>
     </section>
 
-    <!-- CIERRE DE COBRO -->
-    <section class="card" id="cierre">
-      <h2>VII. Cierre Operativo y Liquidación</h2>
-      <p>Generá el resumen de orden con código de socio, créditos de uso aplicados y cobro local en Argentina por Mercado Pago.</p>
-      <form id="orderForm" class="row" style="margin-top:10px">
-        <select id="planSel">
-          <option value="Gestión + Point Smart">Gestión + Point Smart</option>
-          <option value="Pack Audio WAV/320 + recordboxs">Pack Audio WAV/320 + recordboxs</option>
-          <option value="Taller Repostería + JSON-LD">Taller Repostería + JSON-LD</option>
-          <option value="Implementación Hub Completa">Implementación Hub Completa</option>
+    <section class="grid-2" data-panel="mud all">
+      <div class="card">
+        <h2>VI. MUD Radio · Ecualizador Cultural</h2>
+        <div class="eq-row"><span>Tierra</span><input id="eqTierra" type="range" min="0" max="100" value="85" /><span id="vTierra">85</span></div>
+        <div class="eq-row"><span>Oficio</span><input id="eqOficio" type="range" min="0" max="100" value="90" /><span id="vOficio">90</span></div>
+        <div class="eq-row"><span>Señal</span><input id="eqSenal" type="range" min="0" max="100" value="70" /><span id="vSenal">70</span></div>
+        <p id="stageReadout" style="margin-top:8px">Anclaje local, precisión técnica y difusión con beneficio explícito.</p>
+        <div class="row" style="margin-top:10px">
+          <button id="emitMudBtn" class="primary">Emitir Link a Red</button>
+          <a id="mudOutLink" class="btn-ghost" href="https://cybervortex-soluciones-hub.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Emisión</a>
+        </div>
+        <div class="feed" id="radioFeed"></div>
+      </div>
+
+      <div class="card">
+        <h2>VII. Contrato Manuscrito &amp; Manifiesto Judit</h2>
+        <textarea id="pactTerms" rows="5" style="width:100%" aria-label="Términos">Manifiesto Judit &amp; MUD: entramos con criterio, orden y rastro limpio; el valor se canjea en entregables acordados, el cobro se valida por Mercado Pago AR y el soporte vive en cybervortex.contacto@gmail.com.</textarea>
+        <div class="row" style="margin-top:8px">
+          <button id="signBtn" class="primary">Sellar y Exportar .TXT</button>
+          <span id="signStatus" class="status"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CIERRE, TABLA DE CANJE & COBRO -->
+    <section class="card" data-panel="cobro all">
+      <div class="row" style="justify-content:space-between; margin-bottom:8px">
+        <h2>VIII. Tabla de Canje, Cierre por Audiencia y Cobro</h2>
+        <select id="audienceSel" aria-label="Público objetivo">
+          <option value="comercios">Público: Comercios</option>
+          <option value="djs">Público: DJs</option>
+          <option value="talleres">Público: Talleres</option>
         </select>
+      </div>
+      <p id="audienceGuide" style="margin-bottom:10px"></p>
+
+      <div style="overflow-x:auto; margin-bottom:12px">
+        <table>
+          <thead>
+            <tr><th>Tramo</th><th>Acción típica</th><th>Desbloquea (canje)</th><th>Estado</th></tr>
+          </thead>
+          <tbody id="tierBody">
+            <tr data-min="20"><td>20 cr</td><td>Resolver caso o cargar ítem</td><td>Checklist / plantilla base</td><td class="tier-state">Pendiente</td></tr>
+            <tr data-min="50"><td>50 cr</td><td>recordboxs + emisión MUD</td><td>Revisión setlist o catálogo</td><td class="tier-state">Pendiente</td></tr>
+            <tr data-min="100"><td>100 cr</td><td>Circuito completo + orden</td><td>Bonificación / prioridad acordada</td><td class="tier-state">Pendiente</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <form id="orderForm" class="row">
+        <select id="planSel"></select>
         <input id="clientEmail" type="email" required placeholder="cliente@correo.com" />
-        <button type="submit" class="primary">Generar orden y copiar</button>
+        <button type="submit" class="primary">Generar resumen y copiar</button>
       </form>
       <div class="status" id="orderStatus" style="margin-top:8px"></div>
     </section>
@@ -289,100 +310,264 @@
   </main>
 
   <script>
-    const HUB_BASE = "https://cybervortex-soluciones-hub.vercel.app/";
-    const STORAGE_KEY = "cv_unified_v1";
+    const HUB = "https://cybervortex-soluciones-hub.vercel.app/";
+    const CONTACT_EMAIL = "cybervortex.contacto@gmail.com";
+    const KEY = "cv_unified_judit_v1";
 
-    const state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || {
-      actions: 0,
-      credits: 0,
-      leads: 0,
-      log: [],
+    const state = JSON.parse(localStorage.getItem(KEY) || "null") || {
+      actions: 0, credits: 0, leads: 0,
       cakes: [{ name: "Torta red velvet 2 kg", price: "ARS 42000" }]
     };
-    const save = () => localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    const save = () => localStorage.setItem(KEY, JSON.stringify(state));
 
-    const connectors = [
-      { id: "gestion", title: "Gestión Online (#VOHVZR)", camp: "hub_gestion", reward: 20, perk: "Bonifica 20 créditos en implementación", cta: "Activar Gestión" },
-      { id: "cobros", title: "Mercado Pago & Point Smart", camp: "mp_point_smart", reward: 25, perk: "Bonifica 25 créditos en kit de cobro", cta: "Pedir Point Smart" },
-      { id: "infra", title: "Hosting & IA 24/7", camp: "wizhosting_ai", reward: 15, perk: "Bonifica 15 créditos en setup web", cta: "Ver Hosting/IA" },
-      { id: "audio", title: "Pack Master WAV / 320", camp: "wav_320_pack", reward: 30, perk: "Desbloquea revisión de setlist", cta: "Ir a Audio" },
-      { id: "reposteria", title: "Catálogo JSON-LD Taller", camp: "bakery_schema", reward: 15, perk: "Bonifica plantilla de lotes", cta: "Ir a Taller" },
-      { id: "partner", title: "Programa de Partners", camp: "partner_network", reward: 35, perk: "Comisión + prioridad en directorio", cta: "Sumar Partner" }
-    ];
+    // Pestañas
+    const panels = Array.from(document.querySelectorAll("[data-panel]"));
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const tab = btn.dataset.tab;
+        panels.forEach(p => {
+          const list = p.dataset.panel.split(" ");
+          p.hidden = !(list.includes(tab) || (tab === "all" && list.includes("all")));
+        });
+      };
+    });
 
-    function buildTrackedUrl(camp, actionId) {
-      const ref = (document.getElementById("refInput").value || "vohvzr-partner").trim().toLowerCase().replace(/[^a-z0-9_-]/g, "-");
-      return `${HUB_BASE}?ref=${encodeURIComponent(ref)}&utm_source=unified_hub&utm_campaign=${encodeURIComponent(camp)}&utm_content=${encodeURIComponent(actionId)}`;
+    // Sala compartida
+    let bc = null;
+    function pushFeed(msg) {
+      const el = document.createElement("div");
+      el.className = "feed-item";
+      el.textContent = `${new Date().toLocaleTimeString()} · ${msg}`;
+      document.getElementById("radioFeed").prepend(el);
     }
-
-    let channel = null;
     function connectRoom() {
       const room = (document.getElementById("roomInput").value || "vortex-core").trim();
-      if (channel) channel.close();
-      channel = new BroadcastChannel("cv-unified-" + room);
-      channel.onmessage = (ev) => {
-        const m = ev.data || {};
-        if (m.type === "action") applyAction(m.id, m.camp, m.reward, true);
-        if (m.type === "xf") { document.getElementById("xfader").value = m.value; applyXf(m.value); }
+      if (bc) bc.close();
+      bc = new BroadcastChannel("cv-mud-" + room);
+      bc.onmessage = ev => {
+        const d = ev.data || {};
+        if (d.type === "action") applyAction(d.id, d.reward, true);
+        if (d.type === "mud_link") pushFeed(`Red [${d.camp}]: ${d.url}`);
       };
       document.getElementById("syncStatus").textContent = "Sync: " + room;
     }
-    function broadcast(m) { if (channel) channel.postMessage(m); }
     document.getElementById("syncBtn").onclick = connectRoom;
     connectRoom();
 
+    function currentTierLabel(credits) {
+      if (credits >= 100) return "Tramo 100+ (prioridad/bonificación a validar)";
+      if (credits >= 50) return "Tramo 50 (revisión setlist/catálogo)";
+      if (credits >= 20) return "Tramo 20 (checklist/plantilla base)";
+      return "Sin tramo desbloqueado";
+    }
+    function syncTiers() {
+      document.querySelectorAll("#tierBody tr").forEach(tr => {
+        const min = Number(tr.dataset.min || 0);
+        const cell = tr.querySelector(".tier-state");
+        const unlocked = state.credits >= min;
+        cell.textContent = unlocked ? "Listo para canje" : `Faltan ${min - state.credits}`;
+        cell.style.color = unlocked ? "var(--ok)" : "var(--muted)";
+      });
+    }
     function renderMetrics() {
       document.getElementById("mActions").textContent = String(state.actions);
       document.getElementById("mCredits").textContent = String(state.credits);
       document.getElementById("mLeads").textContent = String(state.leads);
+      syncTiers();
     }
 
-    function applyAction(id, camp, reward, fromSync = false) {
-      state.actions += 1;
-      state.credits += reward;
-      state.log.unshift({ ts: new Date().toISOString(), id, camp, reward, url: buildTrackedUrl(camp, id) });
-      state.log = state.log.slice(0, 100);
-      save();
-      renderMetrics();
-      if (!fromSync) broadcast({ type: "action", id, camp, reward });
+    function trackedUrl(camp, id) {
+      const ref = encodeURIComponent((document.getElementById("refInput").value || "vohvzr-partner").trim().toLowerCase());
+      return `${HUB}?ref=${ref}&utm_source=unified_judit&utm_campaign=${encodeURIComponent(camp)}&utm_content=${encodeURIComponent(id)}`;
+    }
+    function applyAction(id, reward, fromSync = false) {
+      state.actions += 1; state.credits += reward; save(); renderMetrics();
+      if (!fromSync) bc?.postMessage({ type: "action", id, reward });
     }
 
+    // Conectores
+    const connectors = [
+      { id: "gestion", title: "Gestión Online", camp: "hub_gestion", reward: 20 },
+      { id: "cobros", title: "Mercado Pago / Point", camp: "mp_point_smart", reward: 25 },
+      { id: "hosting", title: "Hosting & IA", camp: "wizhosting_ai", reward: 15 }
+    ];
     function renderConnectors() {
-      const g = document.getElementById("connectorsGrid");
-      g.innerHTML = "";
+      const g = document.getElementById("connectorsGrid"); g.innerHTML = "";
       connectors.forEach(c => {
-        const url = buildTrackedUrl(c.camp, c.id);
-        const div = document.createElement("div");
-        div.className = "card";
-        div.style.padding = "14px";
-        div.innerHTML = `
-          <span class="badge">+${c.reward} créditos</span>
-          <strong style="display:block; margin-top:6px">${c.title}</strong>
-          <p style="margin:6px 0 10px">${c.perk}</p>
-          <a class="btn-ghost" href="${url}" target="_blank" rel="noopener noreferrer" data-cid="${c.id}">${c.cta} →</a>
-        `;
-        div.querySelector("a").addEventListener("click", () => applyAction(c.id, c.camp, c.reward, false));
+        const div = document.createElement("div"); div.className = "card"; div.style.padding = "12px";
+        div.innerHTML = `<span class="badge">+${c.reward} créditos</span><strong style="display:block;margin:6px 0">${c.title}</strong><a class="btn-ghost" href="${trackedUrl(c.camp, c.id)}" target="_blank" rel="noopener noreferrer">Abrir enlace socio →</a>`;
+        div.querySelector("a").onclick = () => applyAction(c.id, c.reward, false);
         g.appendChild(div);
       });
     }
-    document.getElementById("refInput").addEventListener("input", renderConnectors);
+    document.getElementById("refInput").oninput = renderConnectors;
     renderConnectors();
 
-    // Resolución de casos
-    const casePlaybooks = {
-      gestion: { title: "Alta de Gestión + Socio #VOHVZR", camp: "hub_gestion", reward: 25, steps: "1) Validar catálogo y listas. 2) Abrir enlace con ref. 3) Aplicar créditos en implementación y cerrar por correo." },
-      cobros: { title: "Circuito Mercado Pago + Point Smart", camp: "mp_point_smart", reward: 25, steps: "1) Definir cajas/motos. 2) Activar enlace de cobro. 3) Registrar comprobantes en liquidación." },
-      audio: { title: "Auditoría WAV/320 + Curaduría USB", camp: "wav_320_pack", reward: 30, steps: "1) Bloquear <320 kbps en MultiTrack. 2) Exportar setlist en recordboxs. 3) Canjear créditos en pack master." },
-      reposteria: { title: "Lote, Costos y Metadata JSON-LD", camp: "bakery_schema", reward: 20, steps: "1) Cargar producto y precio en Taller. 2) Exportar JSON-LD. 3) Compartir cotización con Mercado Pago." },
-      infra: { title: "Despliegue Web + Automatización 24/7", camp: "wizhosting_ai", reward: 20, steps: "1) Revisar dominio y sala Sync. 2) Abrir conector de hosting. 3) Consolidar leads en el cierre." }
-    };
-
-    let lastCaseText = "";
     document.getElementById("solveCaseBtn").onclick = () => {
       const key = document.getElementById("caseType").value;
-      const note = document.getElementById("caseNote").value.trim() || "Sin nota adicional";
-      const pb = casePlaybooks[key];
-      const url = buildTrackedUrl(pb.camp, "caso_" + key);
-      applyAction("caso_" + key, pb.camp, pb.reward, false);
-      document.getElementById("caseOutTitle").textContent = `${pb.title} — ${note}`;
-      document.getElementById("caseOutReward").textContent = `+${pb
+      const note = document.getElementById("caseNote").value.trim() || "sin nota";
+      const url = trackedUrl("caso_" + key, key);
+      document.getElementById("caseOutLink").href = url;
+      document.getElementById("caseOutStatus").textContent = `Resuelto (${note}) · +20 créditos de canje`;
+      applyAction("caso_" + key, 20, false);
+    };
+
+    // Audio + recordboxs
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    let ctx, mediaDest, recorder, chunks = [];
+    const decks = { A: new Audio(), B: new Audio() };
+    const xf = { A: null, B: null };
+    function initAudio() {
+      if (ctx) return;
+      ctx = new AudioCtx(); mediaDest = ctx.createMediaStreamDestination();
+      ["A", "B"].forEach(k => {
+        const src = ctx.createMediaElementSource(decks[k]);
+        xf[k] = ctx.createGain(); src.connect(xf[k]); xf[k].connect(ctx.destination); xf[k].connect(mediaDest);
+      });
+      applyXf(Number(document.getElementById("xfader").value));
+    }
+    function applyXf(v) {
+      document.getElementById("xfVal").textContent = v.toFixed(2);
+      if (!ctx) return;
+      xf.A.gain.value = Math.cos(v * Math.PI * 0.5);
+      xf.B.gain.value = Math.sin(v * Math.PI * 0.5);
+    }
+    document.getElementById("xfader").oninput = e => { initAudio(); applyXf(Number(e.target.value)); };
+    document.getElementById("fileInput").onchange = e => {
+      const strict = document.getElementById("strictToggle").checked;
+      Array.from(e.target.files || []).forEach((f, idx) => {
+        const ext = (f.name.split(".").pop() || "").toLowerCase();
+        if (strict && ext === "mp3" && f.size < 1500000) { alert("Archivo pequeño/posible <320: " + f.name); return; }
+        initAudio();
+        const k = idx % 2 === 0 ? "A" : "B";
+        decks[k].src = URL.createObjectURL(f);
+        document.getElementById("q" + k).textContent = `${k}:${ext.toUpperCase()}`;
+        applyAction("audio_load", 10, false);
+      });
+    };
+    document.querySelectorAll(".playBtn").forEach(b => b.onclick = () => { initAudio(); const el = decks[b.dataset.deck]; el.paused ? el.play().catch(() => {}) : el.pause(); });
+    document.getElementById("recBtn").onclick = e => {
+      initAudio();
+      if (!recorder || recorder.state === "inactive") {
+        chunks = []; recorder = new MediaRecorder(mediaDest.stream);
+        recorder.ondataavailable = ev => chunks.push(ev.data);
+        recorder.onstop = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(chunks, { type: "audio/webm" })); a.download = "master.webm"; a.click(); };
+        recorder.start(); e.target.textContent = "Detener";
+      } else { recorder.stop(); e.target.textContent = "Grabar"; }
+    };
+
+    const rb = [{ title: "Night Signal", fmt: "WAV 24-bit" }];
+    function renderRb() {
+      const b = document.getElementById("rbBody"); b.innerHTML = "";
+      rb.forEach(t => { const ok = !t.fmt.includes("128"); b.innerHTML += `<tr><td>${t.title}</td><td>${t.fmt}</td><td><span class="badge ${ok ? "ok" : "warn"}">${ok ? "APTO" : "DESC"}</span></td></tr>`; });
+    }
+    document.getElementById("addRbBtn").onclick = () => {
+      const title = document.getElementById("rbTitle").value.trim(); if (!title) return;
+      rb.push({ title, fmt: document.getElementById("rbFmt").value }); document.getElementById("rbTitle").value = "";
+      renderRb(); applyAction("rb_add", 5, false);
+    };
+    renderRb();
+
+    // Talleres JSON-LD
+    function renderMeta() {
+      const ld = JSON.parse(document.getElementById("system-jsonld").textContent);
+      ld.hasOfferCatalog = { "@type": "OfferCatalog", name: "Taller y Catálogo", itemListElement: state.cakes.map(c => ({ "@type": "Offer", name: c.name, description: c.price })) };
+      document.getElementById("metaPreview").textContent = JSON.stringify(ld, null, 2);
+    }
+    document.getElementById("addCakeBtn").onclick = () => {
+      const name = document.getElementById("cakeName").value.trim(); if (!name) return;
+      const price = document.getElementById("cakePrice").value.trim() || "A cotizar";
+      state.cakes.unshift({ name, price }); save(); renderMeta();
+      document.getElementById("cakeName").value = ""; document.getElementById("cakePrice").value = "";
+      applyAction("cake_add", 10, false);
+    };
+    document.getElementById("exportMetaBtn").onclick = () => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([document.getElementById("metaPreview").textContent], { type: "application/ld+json" }));
+      a.download = "catalogo.jsonld"; a.click();
+    };
+    renderMeta();
+
+    // MUD Radio + Manuscrito
+    function updateEq() {
+      const t = +eqTierra.value, o = +eqOficio.value, s = +eqSenal.value;
+      vTierra.textContent = t; vOficio.textContent = o; vSenal.textContent = s;
+      stageReadout.textContent = t >= o && t >= s ? "Anclaje local, confianza y cobro directo."
+        : o >= t && o >= s ? "Precisión técnica: WAV/320, JSON-LD y conectores limpios."
+        : "Difusión de red con beneficio explícito.";
+    }
+    ["eqTierra", "eqOficio", "eqSenal"].forEach(id => document.getElementById(id).addEventListener("input", updateEq));
+    updateEq();
+    document.getElementById("emitMudBtn").onclick = () => {
+      const url = trackedUrl("mud_radio", "emision");
+      document.getElementById("mudOutLink").href = url;
+      bc?.postMessage({ type: "mud_link", camp: "mud_radio", url });
+      navigator.clipboard?.writeText(url).catch(() => {});
+      pushFeed("Emitido y copiado: " + url);
+      applyAction("mud_emit", 15, false);
+    };
+    document.getElementById("signBtn").onclick = () => {
+      const txt = [
+        "MANIFIESTO JUDIT & MUD",
+        `Fecha: ${new Date().toISOString()}`,
+        `Ref: ${refInput.value}`,
+        `Créditos canje: ${state.credits} (${currentTierLabel(state.credits)})`,
+        `Link: ${mudOutLink.href}`,
+        `Términos: ${pactTerms.value}`,
+        `Contacto: ${CONTACT_EMAIL}`
+      ].join("\n");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([txt], { type: "text/plain;charset=utf-8" }));
+      a.download = "mud-manuscrito.txt"; a.click();
+      signStatus.textContent = "Exportado";
+    };
+
+    // Cierre por audiencia
+    const audienceCopy = {
+      comercios: {
+        guide: "Comercios: enviá el resumen con código de socio y comprobante de Mercado Pago para activar gestión o Point Smart.",
+        plans: ["Gestión + Point Smart (#VOHVZR)", "Alta de catálogo y cobros AR", "Soporte operativo mensual"]
+      },
+      djs: {
+        guide: "DJs: adjuntá el JSON de recordboxs o referencia de set para validar el pack WAV/320 fuera de la pestaña.",
+        plans: ["Pack Master WAV/320 + recordboxs", "Auditoría de biblioteca USB", "Curaduría y emisión MUD"]
+      },
+      talleres: {
+        guide: "Talleres: enviá el lote o JSON-LD exportado junto al correo para coordinar seña o entrega por Mercado Pago.",
+        plans: ["Taller Repostería + JSON-LD", "Plantilla de lotes y costos", "Implementación Hub Completa"]
+      }
+    };
+    const audienceSel = document.getElementById("audienceSel");
+    const planSel = document.getElementById("planSel");
+    const audienceGuide = document.getElementById("audienceGuide");
+    function applyAudience() {
+      const cfg = audienceCopy[audienceSel.value] || audienceCopy.comercios;
+      audienceGuide.textContent = cfg.guide;
+      planSel.innerHTML = cfg.plans.map(p => `<option value="${p}">${p}</option>`).join("");
+    }
+    audienceSel.onchange = applyAudience;
+    applyAudience();
+
+    document.getElementById("orderForm").onsubmit = e => {
+      e.preventDefault();
+      state.leads += 1; save(); renderMetrics();
+      const summary = [
+        `Audiencia: ${audienceSel.value}`,
+        `Plan: ${planSel.value}`,
+        `Ref: ${refInput.value}`,
+        `Créditos canje (no saldo): ${state.credits}`,
+        `Tramo: ${currentTierLabel(state.credits)}`,
+        `Cliente: ${clientEmail.value}`,
+        `Validación: Mercado Pago AR / enlace socio fuera de pestaña`,
+        `Destino: ${CONTACT_EMAIL}`
+      ].join(" | ");
+      navigator.clipboard?.writeText(summary).catch(() => {});
+      orderStatus.textContent = `Resumen copiado (${currentTierLabel(state.credits)}). Enviálo a ${CONTACT_EMAIL} para validar el pago fuera de la pestaña.`;
+    };
+
+    renderMetrics();
+  </script>
+</body>
+</html>
